@@ -1,2 +1,2 @@
 # nvim-config
-My neovim config
+This is my neovim configuration (WIP)
