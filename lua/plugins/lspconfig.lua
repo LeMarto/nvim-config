@@ -1,6 +1,9 @@
 return {
     "neovim/nvim-lspconfig",
     event = { "BufReadPre", "BufNewFile" },
+    dependencies = {
+        {"j-hui/fidget.nvim", opts = {}} 
+    },
     config = function()
         vim.lsp.config("pyright", {
             before_init = function(_, config)
